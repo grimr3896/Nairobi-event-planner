@@ -1,5 +1,6 @@
 
 import React from 'react';
+import Link from 'next/link';
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from 'lucide-react';
 
@@ -22,12 +23,14 @@ export default function Hero() {
         </p>
         
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-          <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold h-14 px-10 text-lg rounded-full group transition-all">
-            Get in Touch
-            <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
+          <Button size="lg" asChild className="bg-primary hover:bg-primary/90 text-white font-bold h-14 px-10 text-lg rounded-full group transition-all">
+            <Link href="#contact">
+              Get in Touch
+              <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
+            </Link>
           </Button>
-          <Button variant="outline" size="lg" className="border-white/20 text-white hover:bg-white/10 h-14 px-10 text-lg rounded-full backdrop-blur-sm">
-            Our Portfolio
+          <Button variant="outline" size="lg" asChild className="border-white/20 text-white hover:bg-white/10 h-14 px-10 text-lg rounded-full backdrop-blur-sm">
+            <Link href="/portfolio">Our Portfolio</Link>
           </Button>
         </div>
       </div>

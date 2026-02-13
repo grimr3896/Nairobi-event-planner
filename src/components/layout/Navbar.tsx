@@ -20,10 +20,11 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: 'Home', href: '#home' },
-    { name: 'Services', href: '#services' },
-    { name: 'About', href: '#about' },
-    { name: 'Contact', href: '#contact' },
+    { name: 'Home', href: '/#home' },
+    { name: 'Services', href: '/#services' },
+    { name: 'About', href: '/#about' },
+    { name: 'Portfolio', href: '/portfolio' },
+    { name: 'Contact', href: '/#contact' },
   ];
 
   return (
@@ -48,8 +49,8 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Button size="sm" className="font-semibold bg-primary hover:bg-primary/90 text-white rounded-full px-6">
-            Get Started
+          <Button size="sm" asChild className="font-semibold bg-primary hover:bg-primary/90 text-white rounded-full px-6">
+            <Link href="/#contact">Get Started</Link>
           </Button>
         </div>
 
@@ -75,7 +76,9 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Button className="w-full bg-primary text-white">Get Started</Button>
+          <Button asChild className="w-full bg-primary text-white">
+            <Link href="/#contact" onClick={() => setMobileMenuOpen(false)}>Get Started</Link>
+          </Button>
         </div>
       )}
     </nav>
