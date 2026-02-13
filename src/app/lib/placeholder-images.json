@@ -1,0 +1,47 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Elegant event setup in Nairobi",
+      "imageUrl": "https://picsum.photos/seed/nairobi-event/1920/1080",
+      "imageHint": "event setup"
+    },
+    {
+      "id": "corporate",
+      "description": "Professional corporate meeting setup",
+      "imageUrl": "https://picsum.photos/seed/corporate/600/400",
+      "imageHint": "corporate meeting"
+    },
+    {
+      "id": "wedding",
+      "description": "Beautiful garden wedding ceremony",
+      "imageUrl": "https://picsum.photos/seed/wedding/600/400",
+      "imageHint": "garden wedding"
+    },
+    {
+      "id": "social",
+      "description": "Vibrant birthday party celebration",
+      "imageUrl": "https://picsum.photos/seed/social/600/400",
+      "imageHint": "birthday party"
+    },
+    {
+      "id": "venue",
+      "description": "Modern event hall venue",
+      "imageUrl": "https://picsum.photos/seed/venue/600/400",
+      "imageHint": "event venue"
+    },
+    {
+      "id": "catering",
+      "description": "Exquisite gourmet catering display",
+      "imageUrl": "https://picsum.photos/seed/catering/600/400",
+      "imageHint": "gourmet food"
+    },
+    {
+      "id": "decor",
+      "description": "Elegant floral event decorations",
+      "imageUrl": "https://picsum.photos/seed/decor/600/400",
+      "imageHint": "event decoration"
+    }
+  ]
+}
